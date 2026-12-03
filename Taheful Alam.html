@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taheful Alam</title>
+<meta name="description" content="Taheful Alam: AI engineer, CS at Queens College (June 2027), co-founder of CowFarmAI, builder of Signal Watch.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;900&family=Red+Hat+Text:wght@400;500;600&family=Red+Hat+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+/* VOICE confident new-grad portfolio, skimmed by a recruiter in 20 seconds
+   IDEA an analyst's desk: each project is a working app window with its evidence beside it
+   PICTURE two stacked app windows in the hero: a Signal Watch report and CowFarmAI's 7-step flow
+   COLOUR oxford blue ground with a faint ruled grid, white windows, magenta for proof
+   TYPE Red Hat Display 900 for the name, Red Hat Text for reading
+   LAYOUT laptop: name and pitch left, windows right; phone: name, windows, buttons, numbers */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#060d22);--ink:light-dark(#0b1433,#e9edf8);--mute:light-dark(#4f5a7c,#a3add0);--line:light-dark(#e2e6f0,#1c2a52);--panel:light-dark(#f5f7fc,#0c1736);--band:#0b1f4b;--deep:#071538;--mag:#e0115f;--magl:light-dark(#fde8f0,#3b0f28);--ok:#11834f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Red Hat Text",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-family:"Red Hat Display",system-ui,sans-serif;letter-spacing:-.02em;line-height:1.05;margin:0}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto}
+.band{padding:clamp(44px,6vw,96px) max(5vw,16px)}
+.mono{font-family:"Red Hat Mono",ui-monospace,monospace}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:9;background:color-mix(in srgb,var(--deep) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#fff;padding:0 max(5vw,16px);border-bottom:1px solid #ffffff17}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:64px}
+.logo{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font:900 18px "Red Hat Display",sans-serif;white-space:nowrap}
+.logo i{width:30px;height:30px;border-radius:8px;background:var(--mag);display:grid;place-items:center;font:900 14px "Red Hat Display",sans-serif;font-style:normal}
+nav ul{display:flex;gap:2px;list-style:none;margin:0;padding:0;overflow-x:auto;scrollbar-width:none}
+nav ul a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none;color:#c9d2ef;border-radius:8px;font-weight:500;white-space:nowrap}
+nav ul a:hover,nav ul a:focus-visible{color:#fff;background:#ffffff14;outline:none}
+nav ul a.cta{background:#fff;color:var(--deep);font-weight:600;margin-left:6px}
+@media(max-width:640px){.logo span{display:none}nav ul a{padding:0 9px;font-size:15px}nav ul a.cta{margin-left:2px}}
+</style>
+<nav><div class="wrap"><a class="logo" href="#top"><i>TA</i><span>Taheful Alam</span></a><ul><li><a href="#projects">Projects</a></li><li><a href="#work">Experience</a></li><li><a href="#skills">Skills</a></li><li><a class="cta" href="#contact">Contact</a></li></ul></div></nav>
+
+<style>
+.hero{background:var(--deep);color:#fff;position:relative;overflow:hidden;padding-bottom:clamp(56px,7vw,110px)}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff0b 1px,transparent 1px),linear-gradient(90deg,#ffffff0b 1px,transparent 1px);background-size:44px 44px;mask-image:radial-gradient(ellipse at 70% 40%,#000 30%,transparent 75%);-webkit-mask-image:radial-gradient(ellipse at 70% 40%,#000 30%,transparent 75%)}
+.hero::after{content:"";position:absolute;width:640px;height:640px;right:-120px;top:-160px;background:radial-gradient(circle,#e0115f40,transparent 62%);pointer-events:none}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center}
+.avail{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:500;color:#d9e0f5;background:#ffffff12;border:1px solid #ffffff22;border-radius:999px;padding:6px 14px 6px 10px}
+.avail b{width:8px;height:8px;border-radius:50%;background:#3ddc84;box-shadow:0 0 0 4px #3ddc8433}
+.hero h1{font-size:clamp(52px,8vw,96px);font-weight:900;letter-spacing:-.035em;line-height:.95;margin:22px 0 0}
+.hero h1 span{display:block;color:#ffffffb8;font-weight:500;font-size:.36em;letter-spacing:-.01em;line-height:1.2;margin-top:16px}
+.hero p.lead{font-size:clamp(17px,1.5vw,19px);color:#c9d2ef;max-width:33em;margin:20px 0 28px}
+.hero p.lead strong{color:#fff;font-weight:600}
+.btns{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 20px;border-radius:12px;font-weight:600;text-decoration:none;border:1.5px solid #ffffff40;color:#fff;transition:transform .15s,background .15s}
+.btn.p{background:var(--mag);border-color:var(--mag)}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.btn svg{width:18px;height:18px;fill:currentColor}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:40px;border-top:1px solid #ffffff26}
+.nums div{padding:16px 14px 0 0}
+.nums div+div{padding-left:14px;border-left:1px solid #ffffff1f}
+.nums strong{display:block;font:900 clamp(26px,3vw,36px)/1 "Red Hat Display",sans-serif;white-space:nowrap}
+.nums span{display:block;font-size:13px;color:#a9b4d9;margin-top:8px;line-height:1.35}
+@media(max-width:920px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .intro{display:contents}.hero .head{order:1}.desk{order:2}.hero .btns{order:3}.nums{order:4;margin-top:8px}}
+@media(max-width:560px){.nums{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:18px}.nums div:nth-child(3){border-left:0;padding-left:0}}
+</style>
+<style>
+.desk{position:relative;padding:0 0 70px 0}
+.win{background:#fff;color:#0b1433;border-radius:16px;overflow:hidden;box-shadow:0 1px 0 #ffffff30 inset,0 40px 80px -30px #000c,0 0 0 1px #ffffff14}
+.win .bar{display:flex;align-items:center;gap:7px;padding:10px 14px;background:#eef1f8;border-bottom:1px solid #dfe3ee;font-size:13px;color:#4f5a7c}
+.win .bar i{width:10px;height:10px;border-radius:50%;background:#d3d8e8}
+.win .bar i:first-child{background:#ff6159}.win .bar i:nth-child(2){background:#ffbd2e}.win .bar i:nth-child(3){background:#28c941}
+.win .bar span{margin-left:auto}
+.w1{position:relative;z-index:2;animation:rise .8s ease-out both}
+.w2{position:absolute;z-index:3;right:-18px;bottom:0;width:min(300px,68%);animation:rise .8s .25s ease-out both}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}}
+.rp{padding:18px 20px 20px}
+.tick{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.tick h3{font-size:24px}
+.tick small{display:block;color:#4f5a7c;font-size:14px;margin-top:5px}
+.risk{text-align:right;flex:none}
+.risk b{display:block;font:900 30px/1 "Red Hat Display",sans-serif;color:var(--mag)}
+.risk em{font-style:normal;font-size:13px;color:#4f5a7c}
+.meter{height:9px;border-radius:6px;background:linear-gradient(90deg,#2bb673,#f2c230 55%,#e0115f);margin:16px 0 4px;position:relative}
+.meter u{position:absolute;top:-6px;width:5px;height:21px;background:#0b1433;border-radius:3px;left:78%;animation:slide 1.4s .3s ease-out both;box-shadow:0 0 0 2px #fff}
+@keyframes slide{from{left:4%}}
+.scale{display:flex;justify-content:space-between;font-size:13px;color:#4f5a7c}
+.claim{border:1px solid #e2e6f0;border-radius:10px;padding:11px 13px;margin-top:12px;font-size:15px;line-height:1.5}
+.tag{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;padding:2px 9px;border-radius:999px;margin-bottom:6px}
+.ok .tag{background:#e2f5eb;color:#0f6b40}
+.no .tag{background:#fde8f0;color:#a00c44}
+.claim mark{background:#fff0a0;padding:0 2px;color:inherit;border-radius:2px}
+.claim cite{display:block;font-style:normal;font-size:13px;color:#4f5a7c;margin-top:6px}
+.no p{text-decoration:line-through;text-decoration-color:#e0115f;text-decoration-thickness:2px;color:#6b7593;margin:0}
+.flow{padding:14px 16px 16px}
+.flow h4{font-size:15px;margin-bottom:10px}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.steps li{display:flex;align-items:center;gap:10px;font-size:14px;color:#0b1433}
+.steps li b{width:20px;height:20px;border-radius:50%;flex:none;display:grid;place-items:center;font-size:12px;background:#e2f5eb;color:#0f6b40}
+.steps li.now b{background:var(--mag);color:#fff}
+.steps li.next{color:#8a93b0}.steps li.next b{background:#eef1f8;color:#8a93b0}
+.caption{position:absolute;left:0;bottom:6px;font-size:13px;color:#93a0c9;max-width:58%}
+@media(max-width:560px){.desk{padding-bottom:0}.w2{position:relative;right:auto;bottom:auto;width:88%;margin:-36px -4px 0 auto}.caption{position:static;max-width:none;margin:12px 0 0}}
+</style>
+<header class="hero band" id="top">
+  <div class="wrap">
+    <div class="intro">
+      <div class="head">
+        <span class="avail"><b></b>Open to new-grad roles · NYC or remote · June 2027</span>
+        <h1>Taheful Alam<span>AI engineer who builds apps that check their own work.</span></h1>
+        <p class="lead">CS at Queens College (CUNY). <strong>Co-founder of CowFarmAI</strong>, an open-source AI app with 300 users, and builder of <strong>Signal Watch</strong>, which reads SEC filings and backs every AI claim with the sentence it came from.</p>
+      </div>
+      <div class="btns">
+        <a class="btn p" href="#projects">See my work</a>
+        <a class="btn" href="https://github.com/TahefulA"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>GitHub</a>
+        <a class="btn" href="mailto:tahefulalam@gmail.com">Email me</a>
+      </div>
+      <div class="nums">
+        <div><strong>300</strong><span>real CowFarmAI users</span></div>
+        <div><strong>17x</strong><span>faster backend after my fix</span></div>
+        <div><strong>0.86</strong><span>AUC, vs. 0.72 for Altman Z''</span></div>
+        <div><strong>9 mo</strong><span>median early bankruptcy warning</span></div>
+      </div>
+    </div>
+    <div class="desk" aria-label="Illustration of my two apps">
+      <div class="win w1">
+        <div class="bar"><i></i><i></i><i></i><span class="mono">signal watch</span></div>
+        <div class="rp">
+          <div class="tick"><div><h3>ACME Corp</h3><small>Credit-risk report from SEC filings</small></div><div class="risk"><b>High</b><em>bankruptcy risk</em></div></div>
+          <div class="meter"><u></u></div>
+          <div class="scale"><span>Low</span><span>Medium</span><span>High</span></div>
+          <div class="claim ok"><span class="tag">✓ Verified claim</span>
+            <div>Liquidity is tight: <mark>cash covers less than two quarters of debt payments</mark>.</div>
+            <cite class="mono">10-K · Liquidity and Capital Resources · sentence 4</cite></div>
+          <div class="claim no"><span class="tag">✕ Thrown out: not in the filing</span>
+            <p>Management expects to refinance its debt next year.</p></div>
+        </div>
+      </div>
+      <div class="win w2">
+        <div class="bar"><i></i><i></i><i></i><span class="mono">cowfarmai</span></div>
+        <div class="flow">
+          <h4>Prompt spec · step 4 of 7</h4>
+          <ol class="steps">
+            <li><b>✓</b>Goal</li><li><b>✓</b>Audience</li><li><b>✓</b>Inputs</li>
+            <li class="now"><b>4</b>Output format</li>
+            <li class="next"><b>5</b>Rules and limits</li>
+          </ol>
+        </div>
+      </div>
+      <p class="caption">Illustrations of my apps, with a made-up company.</p>
+    </div>
+  </div>
+</header>
+
+<style>
+.sec h2{font-size:clamp(34px,4.4vw,52px);font-weight:900;letter-spacing:-.03em}
+.sec .sub{color:var(--mute);margin:12px 0 0;max-width:40em;font-size:17px}
+.proj{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);margin-top:clamp(36px,5vw,56px);padding-top:clamp(36px,5vw,56px);border-top:1px solid var(--line)}
+.proj:first-of-type{border-top:0;padding-top:0}
+.kicker{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:14px;color:var(--mute);font-weight:500}
+.kicker .pill{background:var(--magl);color:var(--mag);font-weight:600;padding:3px 10px;border-radius:999px}
+.proj h3{font-size:clamp(30px,3.4vw,40px);font-weight:900;margin:12px 0 0}
+.proj .one{font-size:18px;margin:12px 0 0;max-width:34em}
+.links{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0 0}
+.links a{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 16px;border:1.5px solid var(--line);border-radius:11px;font-weight:600;text-decoration:none;transition:border-color .15s,color .15s}
+.links a.live{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.links a:hover,.links a:focus-visible{border-color:var(--mag);outline:none}
+.links a.live:hover{background:var(--mag);border-color:var(--mag);color:#fff}
+.pts{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:14px}
+.pts li{position:relative;padding-left:22px}
+.pts li::before{content:"";position:absolute;left:0;top:.62em;width:9px;height:9px;border-radius:2px;background:var(--mag)}
+.pts b{font-weight:600}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:22px}
+.tags span{font-size:13px;padding:5px 11px;border-radius:8px;background:var(--panel);border:1px solid var(--line);color:var(--mute);font-weight:500}
+.proof{background:var(--deep);color:#fff;border-radius:20px;padding:clamp(20px,3vw,30px);align-self:start;position:sticky;top:96px}
+.proof h4{font-size:22px;font-weight:700}
+.proof p{margin:8px 0 22px;color:#a9b4d9;font-size:15px}
+.row{display:grid;grid-template-columns:6.5em minmax(0,1fr) 4.2em;align-items:center;gap:12px;margin:12px 0;font-size:15px}
+.row .t{height:28px;background:#ffffff14;border-radius:8px;overflow:hidden}
+.row .t i{display:block;height:100%;background:#5b6a9c;border-radius:8px;transform-origin:left;animation:grow 1.1s .2s ease-out both}
+.row.hi .t i{background:var(--mag)}
+@keyframes grow{from{transform:scaleX(0)}}
+.row b{text-align:right;white-space:nowrap;font:700 17px "Red Hat Display",sans-serif;font-variant-numeric:tabular-nums}
+.big{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:22px;padding-top:20px;border-top:1px solid #ffffff1f}
+.big strong{display:block;font:900 clamp(28px,3vw,36px)/1 "Red Hat Display",sans-serif;color:#fff}
+.big span{display:block;font-size:13px;color:#a9b4d9;margin-top:6px}
+.more{margin-top:18px}
+.more summary{cursor:pointer;font-weight:600;color:var(--mag);min-height:44px;display:flex;align-items:center}
+.more ul{margin:6px 0 0;padding-left:20px;color:var(--mute)}
+.more li{margin:8px 0}
+@media(max-width:880px){.proj{grid-template-columns:minmax(0,1fr)}.proof{position:static}}
+</style>
+<section class="band sec" id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <p class="sub">Two products I build and run in public. Both have live demos and open code.</p>
+
+    <article class="proj">
+      <div>
+        <div class="kicker"><span class="pill">Co-founder</span><span>2026 to present · open-source AI app · 300 users</span></div>
+        <h3>CowFarmAI</h3>
+        <p class="one">Turns rough requests into structured AI prompt specs through a 7-step guided flow. I helped pivot it from a generic chatbot into this.</p>
+        <div class="links"><a class="live" href="https://cow-farm-ai.vercel.app/">Live demo ↗</a><a href="https://github.com/TahefulA/Cow-Farm-AI">Code on GitHub</a></div>
+        <ul class="pts">
+          <li><b>Found and fixed a 17x slowdown.</b> A load test with 500 simulated users showed database connections held open while waiting on the AI. Freeing them during AI calls took it from 3.4 to 58 requests per second with 0% errors.</li>
+          <li><b>Our code checks the AI, not the other way around.</b> The model returns typed JSON and Pydantic validation decides if each step passes. A 50-case eval suite runs in CI.</li>
+          <li><b>Built an agent that tests its own steps.</b> It splits a task into steps, runs each in a sandbox with limited tools, and moves on only when that step's tests pass. Progress streams live over SSE.</li>
+        </ul>
+        <details class="more"><summary>More: auth, security and the job queue</summary><ul>
+          <li>Added Supabase Auth (email, GitHub, guest), per-account AI rate limits and Cloudflare Turnstile bot protection. Every request checks that the user owns the data it touches.</li>
+          <li>A PostgreSQL job queue (SKIP LOCKED) stops two workers grabbing the same task.</li>
+          <li>Backend in Python/FastAPI, frontend in React/TypeScript.</li>
+        </ul></details>
+        <div class="tags"><span>Python</span><span>FastAPI</span><span>Pydantic</span><span>React</span><span>TypeScript</span><span>PostgreSQL</span><span>Supabase</span><span>SSE</span></div>
+      </div>
+      <aside class="proof">
+        <h4>The 17x fix</h4>
+        <p>Requests per second under load, before and after freeing database connections during AI calls.</p>
+        <div class="row"><span>Before</span><div class="t"><i style="width:5.9%"></i></div><b>3.4/s</b></div>
+        <div class="row hi"><span>After</span><div class="t"><i style="width:100%"></i></div><b>58/s</b></div>
+        <div class="big"><div><strong>0%</strong><span>errors at 300 simulated users</span></div><div><strong>300</strong><span>real users on the app</span></div></div>
+      </aside>
+    </article>
+
+    <article class="proj">
+      <div>
+        <div class="kicker"><span class="pill">Solo project</span><span>TypeScript · Next.js · Python</span></div>
+        <h3>Signal Watch</h3>
+        <p class="one">Type in a stock ticker and get a credit-risk report from the company's SEC filings, where every AI claim links to the exact sentence behind it.</p>
+        <div class="links"><a class="live" href="https://signal-watch-phi.vercel.app/">Live demo ↗</a><a href="https://github.com/TahefulA/signal-watch">Code on GitHub</a></div>
+        <ul class="pts">
+          <li><b>Claims without evidence get thrown out.</b> An AI agent uses tool calls to search 180K filing passages (RAG with pgvector) and must cite its source sentence.</li>
+          <li><b>A bankruptcy model that beats the textbook score.</b> Trained on 10 years of SEC data, it flagged 361 of 606 real bankruptcies a median of 9 months early. Served by a Python/FastAPI service in Docker.</li>
+          <li><b>Automated AI evals on every prompt change.</b> 30 companies with known answers plus an LLM-as-judge run in CI and block regressions. Routing simple steps to a cheaper model cut AI cost 60% with no drop in scores.</li>
+        </ul>
+        <details class="more"><summary>More: MCP server, alerts and postmortems</summary><ul>
+          <li>Shipped an MCP server so Claude and other AI assistants can pull any company's risk report.</li>
+          <li>Signed webhook alerts with retries notify watchlist users within 60 seconds of a new filing.</li>
+          <li>Wrote 7 postmortems on real failures. When the AI provider hit rate limits, the app now switches models and serves the last saved report instead of erroring.</li>
+        </ul></details>
+        <div class="tags"><span>TypeScript</span><span>Next.js</span><span>Python</span><span>scikit-learn</span><span>pgvector</span><span>Gemini API</span><span>SEC EDGAR</span><span>MCP</span><span>Docker</span></div>
+      </div>
+      <aside class="proof">
+        <h4>Beats the standard score</h4>
+        <p>How well each method ranks companies that later went bankrupt (AUC: 0.5 is a coin flip, 1.0 is perfect).</p>
+        <div class="row hi"><span>My model</span><div class="t"><i style="width:72%"></i></div><b>0.86</b></div>
+        <div class="row"><span>Altman Z''</span><div class="t"><i style="width:44%"></i></div><b>0.72</b></div>
+        <div class="big"><div><strong>361/606</strong><span>real bankruptcies flagged</span></div><div><strong>9 mo</strong><span>median early warning</span></div></div>
+      </aside>
+    </article>
+  </div>
+</section>
+
+<style>
+.alt{background:var(--panel);border-block:1px solid var(--line)}
+.split{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);margin-top:36px}
+.tl{list-style:none;margin:0;padding:0;position:relative}
+.tl::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.tl li{position:relative;padding:0 0 32px 36px}
+.tl li:last-child{padding-bottom:0}
+.tl li::before{content:"";position:absolute;left:0;top:6px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--mag)}
+.tl h3{font-size:22px}
+.tl .when{display:block;color:var(--mute);font-size:14px;margin-top:6px;font-weight:500}
+.tl ul{padding-left:18px;margin:12px 0 0}
+.tl ul li{padding:0;margin:6px 0}
+.tl ul li::before{display:none}
+.edu{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:24px;align-self:start}
+.edu h3{font-size:22px}
+.edu .when{display:block;color:var(--mute);font-size:14px;margin-top:6px;font-weight:500}
+.edu dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 16px;margin:20px 0 0;font-size:15px}
+.edu dt{color:var(--mute)}
+.edu dd{margin:0;font-weight:500}
+@media(max-width:880px){.split{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band sec alt" id="work">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <div class="split">
+      <ol class="tl">
+        <li><h3>Co-Founder & AI Engineer, CowFarmAI</h3><span class="when">2026 to present · open source</span>
+          <ul><li>Shaped the product and built the backend, auth and agent described above.</li></ul></li>
+        <li><h3>Software Development Intern, NimbusLoop</h3><span class="when">Early-stage startup · Remote · Jun to Aug 2026</span>
+          <ul><li>Built a reusable React dashboard component that replaced duplicated markup across 4 core views.</li><li>Fixed 12+ full-stack defects and API integration issues in a Node.js/Express app, in weekly Agile sprints and code reviews.</li><li>Wrote Jest unit tests that raised coverage from 20% to 45%.</li></ul></li>
+        <li><h3>Vice President, QC Resolve</h3><span class="when">Queens College, CUNY · Jan 2024 to present</span>
+          <ul><li>Run weekly planning with faculty and a 10+ member team across 5 concurrent projects; every club event delivered on time.</li></ul></li>
+      </ol>
+      <div class="edu">
+        <h3>Queens College, CUNY</h3><span class="when">BA in Computer Science · Aug 2023 to Jun 2027</span>
+        <dl><dt>Graduating</dt><dd>June 2027</dd><dt>Based in</dt><dd>Queens, New York</dd><dt>Looking for</dt><dd>New-grad AI and software roles</dd><dt>Where</dt><dd>NYC or remote</dd></dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.skills{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:36px}
+.sk{border:1px solid var(--line);border-radius:16px;padding:20px}
+.sk h3{font-size:18px;margin-bottom:12px}
+.sk div{display:flex;flex-wrap:wrap;gap:6px}
+.sk span{font-size:14px;padding:5px 10px;border-radius:8px;background:var(--panel);font-weight:500}
+.sk.ai{background:var(--deep);border-color:var(--deep);color:#fff}
+.sk.ai span{background:#ffffff17}
+@media(max-width:960px){.skills{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.skills{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band sec" id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="sk ai"><h3>AI engineering</h3><div><span>RAG + pgvector</span><span>Agents</span><span>Tool calling</span><span>MCP</span><span>LLM evals</span><span>LLM-as-judge</span><span>Gemini API</span><span>Claude API</span><span>Ollama</span></div></div>
+      <div class="sk"><h3>Languages</h3><div><span>Python</span><span>TypeScript</span><span>JavaScript</span><span>Go</span><span>Java</span><span>SQL</span></div></div>
+      <div class="sk"><h3>Frameworks</h3><div><span>React</span><span>Next.js</span><span>FastAPI</span><span>Flask</span><span>Express</span><span>Pydantic</span><span>scikit-learn</span><span>pandas</span><span>pytest</span><span>Jest</span></div></div>
+      <div class="sk"><h3>Tools</h3><div><span>Docker</span><span>Git</span><span>GitHub Actions</span><span>PostgreSQL</span><span>Supabase</span><span>Vercel</span><span>Cloudflare</span></div></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact{background:var(--deep);color:#fff;position:relative;overflow:hidden}
+.contact::after{content:"";position:absolute;width:560px;height:560px;left:-160px;bottom:-300px;background:radial-gradient(circle,#e0115f38,transparent 62%)}
+.contact .wrap{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:end}
+.contact h2{font-size:clamp(40px,5.4vw,68px);font-weight:900;letter-spacing:-.035em}
+.contact p{color:#c9d2ef;margin:16px 0 0;max-width:30em;font-size:18px}
+.contact .btns{justify-content:flex-end}
+.contact .mail{font-size:clamp(16px,1.8vw,19px);overflow-wrap:anywhere}
+footer{background:var(--deep);color:#8792bb;font-size:14px;padding:0 max(5vw,16px) 30px}
+footer .wrap{border-top:1px solid #ffffff17;padding-top:20px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer a{color:#c9d2ef}
+@media(max-width:800px){.contact .wrap{grid-template-columns:minmax(0,1fr)}.contact .btns{justify-content:flex-start}}
+</style>
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Let's build something.</h2>
+      <p>I'm looking for new-grad and entry-level AI and software engineering roles in NYC or remote, starting June 2027.</p>
+    </div>
+    <div class="btns">
+      <a class="btn p mail" href="mailto:tahefulalam@gmail.com">tahefulalam@gmail.com</a>
+      <a class="btn" href="https://github.com/TahefulA">GitHub</a>
+    </div>
+  </div>
+</section>
+<footer><div class="wrap"><span>Taheful Alam · Queens, New York</span><span><a href="https://cow-farm-ai.vercel.app/">CowFarmAI</a> · <a href="https://signal-watch-phi.vercel.app/">Signal Watch</a></span></div></footer>
+
+</body>
+</html>
